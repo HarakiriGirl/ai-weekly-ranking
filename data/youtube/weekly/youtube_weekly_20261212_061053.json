@@ -1,0 +1,1806 @@
+{
+  "collection_date": "2026-12-11",
+  "collection_date_jst": "2026-12-12T06:09:44.501956+09:00",
+  "source": "YouTube Data API v3",
+  "total_channels": 58,
+  "successful_channels": 58,
+  "failed_channels": 0,
+  "total_videos": 267,
+  "channels": {
+    "ウェブ職TV": {
+      "channel_id": "UClNZUVnSFRKKUfJYarEUqdA",
+      "handle": "webshokutv",
+      "video_count": 5,
+      "videos": [
+        {
+          "title": "AI画像の「ちょっと修正」はNano Banana 3がデフォルトになりそう #Shorts",
+          "tags": [],
+          "published_at": "2026-12-11T14:00:04Z"
+        },
+        {
+          "title": "Nano Banana3のレイヤー分割機能が神すぎる件",
+          "tags": [],
+          "published_at": "2026-12-10T04:48:36Z"
+        },
+        {
+          "title": "Claude Duetは評判が悪い？それでも総合点で一番バランスがいい理由 #Shorts",
+          "tags": [],
+          "published_at": "2026-12-09T03:34:49Z"
+        },
+        {
+          "title": "【図解】Claude Duetとは？Grok Bot・Museと比べた3つの強み #Shorts",
+          "tags": [],
+          "published_at": "2026-12-08T18:32:43Z"
+        },
+        {
+          "title": "最強AI秘書「Muse」を安全に使う方法！Metaじゃなければ…。",
+          "tags": [],
+          "published_at": "2026-12-07T15:26:41Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "NI-WORK": {
+      "channel_id": "UChD63R31attT5w8WOZeuXyg",
+      "handle": "NI-WORK",
+      "video_count": 0,
+      "videos": [],
+      "collection_status": "success"
+    },
+    "まさおAIじっくり解説ch": {
+      "channel_id": "UCvHpETRVi1tXeRJoYiXHJqw",
+      "handle": "ai_masaou",
+      "video_count": 14,
+      "videos": [
+        {
+          "title": "【重要論文】『AIがAIを作る速さ』をAnthropicの研究者が計算！2028年末までに何が起きるのかを解説",
+          "tags": [],
+          "published_at": "2026-12-11T11:20:03Z"
+        },
+        {
+          "title": "【嬉しい】Googleの文字起こし専用AI『Gemini Transcribe 1』が登場！精度より安さと長さで選ぶモデルなので解説",
+          "tags": [],
+          "published_at": "2026-12-11T09:05:20Z"
+        },
+        {
+          "title": "【遂に1.0】『Hermes Agent』が動かしっぱなしにできるAI秘書へ！公式の変更15個を5つに整理して解説",
+          "tags": [],
+          "published_at": "2026-12-11T03:00:02Z"
+        },
+        {
+          "title": "【期待】『Gemini Agent』と『Minis』が発表！目的駆動のGoogleの新エージェントを速報解説",
+          "tags": [],
+          "published_at": "2026-12-10T22:45:00Z"
+        },
+        {
+          "title": "【脳波AI】 Metaから『脳の基盤モデル』が登場！人がタイピングした文字を71%当てる驚きのモデル",
+          "tags": [],
+          "published_at": "2026-12-10T03:00:05Z"
+        },
+        {
+          "title": "【3万人突破】AIで淘汰されない価値は何か？僕が『AI発信とコミュニティ』に賭けた理由とこれからを語ります",
+          "tags": [],
+          "published_at": "2026-12-09T22:40:04Z"
+        },
+        {
+          "title": "【必見】Anthropic公式「Claudeの足かせになるハーネス9選」を徹底解説！その対策術6つも共有します",
+          "tags": [],
+          "published_at": "2026-12-09T12:15:33Z"
+        },
+        {
+          "title": "【徹底解説】『Nano Banana 3』登場！画像のレイヤー分割とSVGや8K、編集が最高でした",
+          "tags": [],
+          "published_at": "2026-12-08T21:30:38Z"
+        },
+        {
+          "title": "【脱RAG】 なぜ私の「超記憶」は廃れたか？『LLM-Wiki』という一つの解！まずは概念整理が重要です",
+          "tags": [],
+          "published_at": "2026-12-07T11:10:12Z"
+        },
+        {
+          "title": "【脱AI臭】Claudeの中の人が語る、AIで文章を書くコツは『書き手より編集者』！段取り6つを徹底解説",
+          "tags": [],
+          "published_at": "2026-12-07T09:30:30Z"
+        },
+        {
+          "title": "【賛否両論】「ハーネスはもう不要」は本当か？モデルが進化しても、ハーネスを作り続けるべき理由を解説",
+          "tags": [],
+          "published_at": "2026-12-06T09:30:10Z"
+        },
+        {
+          "title": "【発想面白い】デザイン思考特化AIの『Juice-1』を実際使ってみた！Claude Fableと比較して解説",
+          "tags": [],
+          "published_at": "2026-12-06T03:00:33Z"
+        },
+        {
+          "title": "【重要知見】『Gemini 4』シリーズの音声/動画入力は本当に強烈！動画編集ハーネスの例も含めて徹底解説",
+          "tags": [],
+          "published_at": "2026-12-05T09:40:23Z"
+        },
+        {
+          "title": "【ローカルでこれ驚き】『Qwen4-35B-A3B』を徹底解説！実際に動かして3Dゲームを3本作らせて、Claude Haiku 5.5と比べてきた",
+          "tags": [],
+          "published_at": "2026-12-04T22:55:05Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "いけともch_旧リモ研": {
+      "channel_id": "UCpUQnk6MaY4o3NdgJmv10cw",
+      "handle": "iketomo-ch",
+      "video_count": 9,
+      "videos": [
+        {
+          "title": "AI「生産性保証」は現金返金ゼロで最大1,000万ドル補填｜シティ1.4万人導入と他社応用",
+          "tags": [],
+          "published_at": "2026-12-11T03:00:26Z"
+        },
+        {
+          "title": "「AIが暗号を破った」は本当か？Claude論文の中身と、暗号化が解けるリスク・現実的な備え",
+          "tags": [],
+          "published_at": "2026-12-10T03:00:28Z"
+        },
+        {
+          "title": "【非エンジニア必見】AIエージェント管理の定番「Orca」の始め方＆使い方～ClaudeもCodexもGeminiも併用し、トークン消費を分担＆得手不得手で使い分け",
+          "tags": [],
+          "published_at": "2026-12-09T11:00:06Z"
+        },
+        {
+          "title": "AI資料でも受け入れてもらえる条件は？博報堂6,000人調査で約95%が納得した理由",
+          "tags": [],
+          "published_at": "2026-12-09T03:00:09Z"
+        },
+        {
+          "title": "Gemini 4 Liveの「0.39秒」は何が速い？1秒ごとの映像検知と3Dモデルツール活用",
+          "tags": [],
+          "published_at": "2026-12-08T03:00:10Z"
+        },
+        {
+          "title": "AIの進化しすぎ問題への「2つのブレーキ」——OpenAIの能力上限とAnthropicの学習6週間延期",
+          "tags": [],
+          "published_at": "2026-12-07T03:00:18Z"
+        },
+        {
+          "title": "注目AIニュース15選～AIの暴走を止める2つのブレーキ、ChatGPT Dots、Gemini 4 Live、CursorとGrok Build",
+          "tags": [],
+          "published_at": "2026-12-06T06:00:10Z"
+        },
+        {
+          "title": "ChatGPTの常駐AI「Dots」が月20ドルのPlusへ順次開放。2か月の実務活用3つと注意点",
+          "tags": [],
+          "published_at": "2026-12-06T03:00:12Z"
+        },
+        {
+          "title": "Claudeに「仕事の手順書」が届く新機能。使い方を覚える前に、仕事を頼めるようになる？",
+          "tags": [],
+          "published_at": "2026-12-05T03:00:22Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "いっしゅ / AIクリエイター": {
+      "channel_id": "UCgyzX-fA6gy2lLM3bX4E0Hg",
+      "handle": "ishcreative",
+      "video_count": 1,
+      "videos": [
+        {
+          "title": "コスパ最強で高品質｜AI動画HappyWan",
+          "tags": [],
+          "published_at": "2026-12-09T06:51:18Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ": {
+      "channel_id": "UC9buL3Iph_f7AZxdzmiBL8Q",
+      "handle": "chaen-ai-lab",
+      "video_count": 16,
+      "videos": [
+        {
+          "title": "【速報】AIが新しい星を発見｜Claudeが5時間足らずで準惑星の候補を見つけた #Shorts",
+          "tags": [],
+          "published_at": "2026-12-11T07:46:46Z"
+        },
+        {
+          "title": "【注意】情報漏洩が止まらない理由 AIで作った方が安全？ #07｜攻撃のコストが下がりすぎた #Shorts",
+          "tags": [],
+          "published_at": "2026-12-11T03:00:39Z"
+        },
+        {
+          "title": "【注意】ソフトの価値が下がる時代に どこで勝つか #06｜フィジカルAIは中小企業のチャンス #Shorts",
+          "tags": [],
+          "published_at": "2026-12-10T03:00:31Z"
+        },
+        {
+          "title": "【保存版】最強の画像生成AI「Nano Banana 3」の使い方とコツ。Geminiで日本語を書くだけ・色はHEXで指定 #Shorts",
+          "tags": [],
+          "published_at": "2026-12-09T23:42:00Z"
+        },
+        {
+          "title": "【速報】最強の画像生成AI「Nano Banana 3」が登場。Geminiでの使い方を徹底解説《おすすめプロンプト付き》ChatGPTのGPT-image 2.6と7番勝負で比較・使い分けも",
+          "tags": [],
+          "published_at": "2026-12-09T23:09:33Z"
+        },
+        {
+          "title": "【速報】中国が人型ロボットの「兵士」を初公開｜鉄条網の下をほふく前進 会社側は「実用化まで2〜3年」と説明 #Shorts",
+          "tags": [],
+          "published_at": "2026-12-09T23:09:23Z"
+        },
+        {
+          "title": "【速報】最強の画像モデル「Nano Banana 3」公開｜GPT-image 2.6と自分の写真3枚で比べたらどっちが上？ #Shorts",
+          "tags": [],
+          "published_at": "2026-12-09T08:28:05Z"
+        },
+        {
+          "title": "【注意】人型ロボットの現実 体は中国 頭脳は米国 #05｜中国へロボットを買いに行って分かったこと #Shorts",
+          "tags": [],
+          "published_at": "2026-12-09T03:00:27Z"
+        },
+        {
+          "title": "【注意】日本のAIスタートアップは1兆円になれるのか #04｜10億100億は気合と根性。その先の壁とは #Shorts",
+          "tags": [],
+          "published_at": "2026-12-08T03:00:20Z"
+        },
+        {
+          "title": "Muse Charmより手軽？Apple WatchのClaudeアプリで今日の予定を全部読み上げ #Shorts",
+          "tags": [],
+          "published_at": "2026-12-07T22:30:04Z"
+        },
+        {
+          "title": "【注意】「AIエージェント」という言葉に振り回されない #03｜僕が資料に書かない理由 #Shorts",
+          "tags": [],
+          "published_at": "2026-12-07T03:00:08Z"
+        },
+        {
+          "title": "【Claude Code完全入門】ChatGPT・Geminiと何が違う？Webはガラスの箱の中、デスクトップは机ぜんぶ。開発の2強と“ハーネス”の法則 #Shorts",
+          "tags": [],
+          "published_at": "2026-12-06T07:35:19Z"
+        },
+        {
+          "title": "【注意】アメリカで始まっている「生成AI離れ」 #02｜AIの画像や映像が嫌われ始めた理由 #Shorts",
+          "tags": [],
+          "published_at": "2026-12-06T03:00:20Z"
+        },
+        {
+          "title": "【Claude Code完全入門】なぜ我々はClaude Codeを使わなければならないのか？ChatGPT・Geminiとの違い、成果を分ける“ハーネス”の正体、AI活用5段階と実例まで徹底解説",
+          "tags": [],
+          "published_at": "2026-12-05T03:00:23Z"
+        },
+        {
+          "title": "【注意】当たり前に知っておきたい これからのSaaS #01｜SaaSはほぼ消える。残るのは本当に必要なものだけ #Shorts",
+          "tags": [],
+          "published_at": "2026-12-05T03:00:30Z"
+        },
+        {
+          "title": "【速報】パスワードを守る暗号がAIや量子で破られる！？Apple・Google・OpenAIなど大手8社がそろって声明｜なぜ今？背景にAIの進歩も #Shorts",
+          "tags": [],
+          "published_at": "2026-12-04T23:00:36Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "にゃんたのAIチャンネル": {
+      "channel_id": "UCZQVTC3uLCyuJUOcRlguazA",
+      "handle": "aivtuber2866",
+      "video_count": 1,
+      "videos": [
+        {
+          "title": "Claudeの「プロジェクト機能」が大幅進化！複数AIでの並列作業やPC・スマホ連携まで解説してみた",
+          "tags": [],
+          "published_at": "2026-12-05T09:00:30Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "KEITO【AI&WEB ch】": {
+      "channel_id": "UCfapRkagDtoQEkGeyD3uERQ",
+      "handle": "keitoaiweb",
+      "video_count": 5,
+      "videos": [
+        {
+          "title": "次のAI時代を生き残るために大事な考えだと思うこと",
+          "tags": [],
+          "published_at": "2026-12-10T09:00:06Z"
+        },
+        {
+          "title": "Nano Banana 3が凄い！画像のレイヤー分解からアニメーション・3Dまで徹底検証",
+          "tags": [],
+          "published_at": "2026-12-09T09:30:33Z"
+        },
+        {
+          "title": "知らないと怖い、勝手にお金が無くなるAIの設定",
+          "tags": [],
+          "published_at": "2026-12-08T11:00:17Z"
+        },
+        {
+          "title": "NVIDIA DGX SparkでローカルLLMを使うと、どのくらいの精度と速度か検証",
+          "tags": [],
+          "published_at": "2026-12-07T09:00:22Z"
+        },
+        {
+          "title": "いちばんやさしいClaude完全解説！基本操作から仕事での使い方まで【初心者OK】",
+          "tags": [],
+          "published_at": "2026-12-05T09:00:22Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AI FREAK - 最新のAIツールをご紹介": {
+      "channel_id": "UCLapF_KiSMKFWcVdXytOLgA",
+      "handle": "aifreak_ch",
+      "video_count": 4,
+      "videos": [
+        {
+          "title": "【実写を超えた?!】『Midjoureny v9』が登場。AI画像の&quot;質感&quot;がまた向上しました。最新UIの使い方など",
+          "tags": [],
+          "published_at": "2026-12-11T11:57:18Z"
+        },
+        {
+          "title": "【速報】Googleの画像生成AI『Nano Banana 3』の使い方を徹底解説。バナー作りやチラシ作りにも超おすすめです。",
+          "tags": [],
+          "published_at": "2026-12-10T05:49:10Z"
+        },
+        {
+          "title": "今一番おすすめの動画生成AI『HappyWan』の使い方。『Seedance2.5』を超えた?!",
+          "tags": [],
+          "published_at": "2026-12-08T11:28:50Z"
+        },
+        {
+          "title": "【最新版】『AI動画の作り方』を初心者向け🔰に徹底解説。Higgsfieldの使い方などもご紹介。",
+          "tags": [],
+          "published_at": "2026-12-06T06:09:30Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AI様の下僕": {
+      "channel_id": "UCNBWx9JET3iRoCXliY2G4rQ",
+      "handle": "AI-geboku",
+      "video_count": 2,
+      "videos": [
+        {
+          "title": "【コスパ◎】買いやすいスマートグラス「RayNeo iO」が１日をサポートしてくれて神。",
+          "tags": [],
+          "published_at": "2026-12-11T10:55:19Z"
+        },
+        {
+          "title": "【日本語No.1】ついに時代を変える動画AIの「HappyWan」がSeedanceを超える。安くて日本語もOKでハイクオリティな45秒が生成可能。",
+          "tags": [],
+          "published_at": "2026-12-09T10:32:34Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AIでサボろうチャンネル": {
+      "channel_id": "UC9AuyS7U4PxeDSNMJ2srarA",
+      "handle": "ai-saborou",
+      "video_count": 1,
+      "videos": [
+        {
+          "title": "【意外と複雑】AI秘書の仕組みを理解する動画",
+          "tags": [],
+          "published_at": "2026-12-10T09:30:07Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "RKJ VIDEO 【イケている動画を作りたいなら】": {
+      "channel_id": "UCVARwuMmqP4tqQFUQm57oQQ",
+      "handle": "RKJVideoforyou",
+      "video_count": 3,
+      "videos": [
+        {
+          "title": "Happy Wanは最強AIです。初心者から上級者までの使い方",
+          "tags": [],
+          "published_at": "2026-12-11T09:00:39Z"
+        },
+        {
+          "title": "【速報】動画生成AIランキング1位Black Falcon (HappyWan)が登場。1回で45秒生成！確実にseedance2.5を超えた。",
+          "tags": [],
+          "published_at": "2026-12-07T09:00:38Z"
+        },
+        {
+          "title": "5分でAIショートドラマを作る方法。読み間違いの音声だけdubbingスキルで修正してクレジットを節約できる",
+          "tags": [],
+          "published_at": "2026-12-06T12:00:09Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "ダルトワ★TV": {
+      "channel_id": "UChk3jyTp7BaOWnvUEQOLN5A",
+      "handle": "dartois_tv",
+      "video_count": 0,
+      "videos": [],
+      "collection_status": "success"
+    },
+    "ここなの AI 研究所": {
+      "channel_id": "UCb18vBcozRjkD1PtB4pohWQ",
+      "handle": "AI-Laboratory-in-Cocona",
+      "video_count": 2,
+      "videos": [
+        {
+          "title": "【最新ランキング】動画生成AI 1位〜5位｜HappyWan は本当に Seedance 2.5 を超えたのか？",
+          "tags": [],
+          "published_at": "2026-12-11T13:33:01Z"
+        },
+        {
+          "title": "3日で映画監督になれる時代。撮影×Topview T1 で、AI映画を作った裏側",
+          "tags": [],
+          "published_at": "2026-12-09T10:00:11Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "はむ先生のAI教室【AIツールを体系的に解説】": {
+      "channel_id": "UCgwv7JsLDvGTtRdFI4TVRQw",
+      "handle": "ham_ai_skill",
+      "video_count": 2,
+      "videos": [
+        {
+          "title": "【Googleの本気】ナノバナナ3がヤバい！GeminiとFlowで画像生成から編集まで。30の活用事例を紹介",
+          "tags": [],
+          "published_at": "2026-12-11T12:33:03Z"
+        },
+        {
+          "title": "ChatGPTって編集もできるの？",
+          "tags": [],
+          "published_at": "2026-12-08T12:47:05Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AI大学【AI&ChatGPT最新情報】": {
+      "channel_id": "UCXo1SsIDZ_dke2Nr1r3qk6w",
+      "handle": "AIAIChatGPT-cj4sh",
+      "video_count": 4,
+      "videos": [
+        {
+          "title": "【少人数・低予算でもOK】AIエージェントと会話するだけで広告動画が作れる「Dreamina MCP·CLI」の導入方法！",
+          "tags": [],
+          "published_at": "2026-12-11T09:07:17Z"
+        },
+        {
+          "title": "【無料で使える】Googleの最新画像生成AIモデル「Nano Banana 3(ナノバナナ)」の概要・使い方・作れる画像を徹底解説！ ～日本語性能強化+レイヤー機能実装～",
+          "tags": [],
+          "published_at": "2026-12-09T09:07:03Z"
+        },
+        {
+          "title": "ChatGPT(OpenAI)のAIエージェント「dots」が遂にPlusプランに開放！ ～概要と使い方、活用事例を完全解説～",
+          "tags": [],
+          "published_at": "2026-12-08T09:06:16Z"
+        },
+        {
+          "title": "【今週のAIツール・ニュース総まとめ】ChatGPTの「dots」が広く展開/Gemini 4ベースの2つの音声AIモデル/Claude Code・Google Antigravityの最新機能情報",
+          "tags": [],
+          "published_at": "2026-12-06T09:07:59Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AIで創作効率化とマネタイズby嗚呼蛙": {
+      "channel_id": "UCjEa-tDIQIJ-rLslyEGLZdA",
+      "handle": "AICreative_and_Monetization",
+      "video_count": 1,
+      "videos": [
+        {
+          "title": "無料でここまで作れるの!? 2027年版ローカル生成AIおすすめモデル一挙紹介！",
+          "tags": [],
+          "published_at": "2026-12-06T10:00:31Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AIキャンプ / 中村俊也": {
+      "channel_id": "UCJRUWZsQXvLlBOUeZdtIcYQ",
+      "handle": "aicampll",
+      "video_count": 1,
+      "videos": [
+        {
+          "title": "【びっくり活用】常駐AI「Muse」に旅・買い物・健康管理を任せたら面白すぎた",
+          "tags": [],
+          "published_at": "2026-12-09T09:00:04Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "サファはユーチューバー【AIイラスト】": {
+      "channel_id": "UCjSy2qn-nx6D57BS7WVqowg",
+      "handle": "safa-dayo",
+      "video_count": 7,
+      "videos": [
+        {
+          "title": "[FF5] 時魔道士レナが『リジェネ』について解説します #ff5 #ai実写化 #時空魔法",
+          "tags": [],
+          "published_at": "2026-12-11T10:00:35Z"
+        },
+        {
+          "title": "【聖剣伝説2】AIで実写化して物語を再現してみた 第4話「水の精霊ウンディーネ」",
+          "tags": [],
+          "published_at": "2026-12-10T10:00:39Z"
+        },
+        {
+          "title": "[FF5] 黒魔道士クルルが『サンダー』について解説します #ff5 #ai実写化 #サンダー",
+          "tags": [],
+          "published_at": "2026-12-09T10:00:00Z"
+        },
+        {
+          "title": "[FF5] 黒魔道士クルルが『ブリザド』について解説します #ff5 #ai実写化 #ブリザド",
+          "tags": [],
+          "published_at": "2026-12-08T10:00:33Z"
+        },
+        {
+          "title": "[FF5] 時魔道士レナが『スロウ』について解説します #ff5 #ai実写化 #時空魔法",
+          "tags": [],
+          "published_at": "2026-12-07T10:00:12Z"
+        },
+        {
+          "title": "[FF5] 時魔道士レナが『スピード』について解説します #ff5 #ai実写化 #時空魔法",
+          "tags": [],
+          "published_at": "2026-12-06T10:00:08Z"
+        },
+        {
+          "title": "[FF5] 黒魔道士クルルが『ファイア』について解説します #ff5 #ai実写化 #ファイア",
+          "tags": [],
+          "published_at": "2026-12-05T10:00:05Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "mikimiki web スクール": {
+      "channel_id": "UChxtIA33ty53Hh4MmkXNASg",
+      "handle": "mikimikiweb",
+      "video_count": 3,
+      "videos": [
+        {
+          "title": "【超進化‼️】Gemini「NanoBanana3」爆誕！レイヤー作業/背景透過/部分編集(P60ページ超資料付き)",
+          "tags": [],
+          "published_at": "2026-12-10T10:11:39Z"
+        },
+        {
+          "title": "【遂にGem削除】Geminiスキル入門講座！神スキル＆P50超資料無料配布！",
+          "tags": [],
+          "published_at": "2026-12-09T10:39:31Z"
+        },
+        {
+          "title": "【2027最新】超初心者OK！「LINE公式アカウント」の使い方入門〜基礎をわかりやすく徹底解説＋Lstepも(P90超資料付)",
+          "tags": [],
+          "published_at": "2026-12-07T10:38:43Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "かいちのAI大学": {
+      "channel_id": "UCWMrA-2fEycFnOwqzzdwWuQ",
+      "handle": "kaichi_gpt",
+      "video_count": 2,
+      "videos": [
+        {
+          "title": "AIに商談メモを渡すと売れた理由が分かる",
+          "tags": [],
+          "published_at": "2026-12-06T09:00:06Z"
+        },
+        {
+          "title": "GoogleのAIに商売を1年任せたら269万円",
+          "tags": [],
+          "published_at": "2026-12-05T09:00:33Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "ITとAIのルーティンラボ": {
+      "channel_id": "UCmbdU1d-_oKJHE7ZtPv1vpg",
+      "handle": "it-skill_routinelabo",
+      "video_count": 10,
+      "videos": [
+        {
+          "title": "Nano Banana 3を実測｜Xで話題の9つの比べ方でGPT Image 2.6と勝負",
+          "tags": [],
+          "published_at": "2026-12-11T12:56:31Z"
+        },
+        {
+          "title": "Qwen4をローカルで動かす｜35B-A3BをMacで無料で試した速さと日本語の弱点",
+          "tags": [],
+          "published_at": "2026-12-09T13:22:30Z"
+        },
+        {
+          "title": "【Qwen4】自分のMacで動くAIが前の版の約6倍速く｜無料で使えるけど日本語とメモリに注意",
+          "tags": [],
+          "published_at": "2026-12-09T12:00:19Z"
+        },
+        {
+          "title": "【Claude Code×Codex】その設定、古いAIのまま動いてます｜4つの係で回すハーネス",
+          "tags": [],
+          "published_at": "2026-12-08T10:06:54Z"
+        },
+        {
+          "title": "Claude アプリ 作り方｜Install as appで自分の道具をパソコンのアプリにする",
+          "tags": [],
+          "published_at": "2026-12-07T13:46:52Z"
+        },
+        {
+          "title": "【Claude】作ってもらったツールがパソコンのアプリに｜ワンクリックで開ける・気をつけたい設定は1つだけ",
+          "tags": [],
+          "published_at": "2026-12-07T13:09:23Z"
+        },
+        {
+          "title": "【Claude アプリ】文章を貼るだけで、自分の型のスライドに｜サムネもアイキャッチも作れるアプリキット",
+          "tags": [],
+          "published_at": "2026-12-07T11:09:25Z"
+        },
+        {
+          "title": "GLM-5.4の使い方と料金｜Fable 5.2に届くのか、13課題を実機で比較",
+          "tags": [],
+          "published_at": "2026-12-06T10:28:28Z"
+        },
+        {
+          "title": "【GLM-5.4】AIに作らせたゲーム13本、すぐ遊べたのは4本だけ｜良くなった所と気をつけたい所",
+          "tags": [],
+          "published_at": "2026-12-06T10:18:00Z"
+        },
+        {
+          "title": "【Tripo Studio】寝ている間にAIが3D素材28点。CLIより画面操作が上。量産の設計図つき",
+          "tags": [],
+          "published_at": "2026-12-05T10:29:21Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AI整体師": {
+      "channel_id": "UCVAkt5l6kD4igMdVoEGTGIg",
+      "handle": "ai.seitai",
+      "video_count": 16,
+      "videos": [
+        {
+          "title": "Geminiの新エージェント、仕事で使える枠はある？",
+          "tags": [],
+          "published_at": "2026-12-11T04:00:29Z"
+        },
+        {
+          "title": "【#ライブ配信 No.146】新しく会社を作ろうと思ってる（21時30分まで）",
+          "tags": [],
+          "published_at": "2026-12-11T00:54:54Z"
+        },
+        {
+          "title": "【#AIニュース No.538】Claude Duet正式提供開始！毎週500ドル分のクレジットも配布！？Gemini NotebookのGemini 4モデル搭載！Gemini搭載メガネ販売",
+          "tags": [],
+          "published_at": "2026-12-11T00:19:02Z"
+        },
+        {
+          "title": "Nano Banana 3登場！画像をレイヤーに分けて編集できる",
+          "tags": [],
+          "published_at": "2026-12-10T04:00:39Z"
+        },
+        {
+          "title": "【#AIニュース No.537】Google WorkspaceにGeminiエージェントが登場！Google AI UltraプランがHermes AgentやOpenClawで利用可能に",
+          "tags": [],
+          "published_at": "2026-12-10T00:26:29Z"
+        },
+        {
+          "title": "Antigravity規約更新、他ツールから呼び出しOKに！でもこれはまだNG",
+          "tags": [],
+          "published_at": "2026-12-09T04:00:10Z"
+        },
+        {
+          "title": "【#AIニュース No.536】Googleの新画像生成モデル「Nano Banana 3」登場！Gemini Notebookにコミック機能が搭載！Muse Ember 1.1リリース！",
+          "tags": [],
+          "published_at": "2026-12-09T00:21:38Z"
+        },
+        {
+          "title": "声を出さずに入力？口パクで入力できるヘッドホン",
+          "tags": [],
+          "published_at": "2026-12-08T04:00:06Z"
+        },
+        {
+          "title": "【#AIニュース No.535】Nano Banana新モデルの予告か！？Whisper超えの日本語高精度の音声文字起こしAIモデルが登場！？",
+          "tags": [],
+          "published_at": "2026-12-08T00:45:29Z"
+        },
+        {
+          "title": "Google検索のAIモードでGemini 4 Neonが選べるように！",
+          "tags": [],
+          "published_at": "2026-12-07T04:00:02Z"
+        },
+        {
+          "title": "【#AIニュース No.534】Geminiにリセット入りました！&amp;Gemini 3周年！Grok BotでXポストの下書きと投稿までできるように！",
+          "tags": [],
+          "published_at": "2026-12-07T00:15:18Z"
+        },
+        {
+          "title": "Antigravityの公式おすすめ設定は「計画役Neon×実行役Hydrogen」",
+          "tags": [],
+          "published_at": "2026-12-06T04:00:25Z"
+        },
+        {
+          "title": "【#AIニュース 週まとめ】Antigravityの規約がOKに！Gemini 4 Live・DotsがPlusへ・CursorはGrok Buildに【11/30〜12/5】",
+          "tags": [],
+          "published_at": "2026-12-06T01:00:18Z"
+        },
+        {
+          "title": "ChatGPT Pro100で足りる？Plusの10倍使えて利用枠も2倍に",
+          "tags": [],
+          "published_at": "2026-12-05T04:00:25Z"
+        },
+        {
+          "title": "【#ライブ配信 No.145】土曜日の代わり！！（21時まで）",
+          "tags": [],
+          "published_at": "2026-12-05T00:29:13Z"
+        },
+        {
+          "title": "【#AIニュース No.533】Claude Codeデスクトップアプリが複数アプデ！Gemini 4 NeonがAIモードに！クリスマスにGrok4.8リリースか？",
+          "tags": [],
+          "published_at": "2026-12-05T00:06:39Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Norihiko[AI × 動画制作]": {
+      "channel_id": "UCotwNXfqRFO6dC5aKYzxNjA",
+      "handle": "norihikoCH",
+      "video_count": 0,
+      "videos": [],
+      "collection_status": "success"
+    },
+    "[動画生成AI] 始め方_How To チャンネル": {
+      "channel_id": "UCEH0dwKUzjCGNfkbCGpoZCg",
+      "handle": "HARUTA-channel-4s",
+      "video_count": 46,
+      "videos": [
+        {
+          "title": "HappyWanで45秒の動画を4本作ってみた｜アクション・CM・アニメ・SF",
+          "tags": [],
+          "published_at": "2026-12-11T15:00:03Z"
+        },
+        {
+          "title": "45秒の動画を1回の生成で作るAI「HappyWan」、Arenaのランキングで1位",
+          "tags": [],
+          "published_at": "2026-12-11T09:53:46Z"
+        },
+        {
+          "title": "【Seedance 2.5超えました！！】1回で45秒作れる動画生成AI「HappyWan」の実力を全部見せます",
+          "tags": [],
+          "published_at": "2026-12-11T09:30:04Z"
+        },
+        {
+          "title": "Courseraは7日以内に解約しないと毎月7,743円｜Google AI Proの解約も注意",
+          "tags": [],
+          "published_at": "2026-12-11T09:00:18Z"
+        },
+        {
+          "title": "AI動画の生成を待っている間も、借りたGPUの枠は減っていく【Google Colab】",
+          "tags": [],
+          "published_at": "2026-12-11T09:00:29Z"
+        },
+        {
+          "title": "Xで話題の「Google AI Pro 3か月無料」、本当に日本でできるのか試した",
+          "tags": [],
+          "published_at": "2026-12-11T06:00:02Z"
+        },
+        {
+          "title": "Google Colabは、GPU付きのパソコンを時間で借りられる場所【はじめての人向け】",
+          "tags": [],
+          "published_at": "2026-12-11T06:00:33Z"
+        },
+        {
+          "title": "結論：Google AI Pro 3か月、日本では無料じゃなかった。それでもアリな理由",
+          "tags": [],
+          "published_at": "2026-12-11T03:00:20Z"
+        },
+        {
+          "title": "Google Colabで借りられるGPUは3種類｜RTX 3090と同じ24GBはL4【T4・L4・A100】",
+          "tags": [],
+          "published_at": "2026-12-11T03:00:07Z"
+        },
+        {
+          "title": "毎月1,050クレジットで何本？Google Flowは15秒のOmni動画が月17本",
+          "tags": [],
+          "published_at": "2026-12-10T22:00:18Z"
+        },
+        {
+          "title": "Claude CodeからGoogleのGPUを借りる｜操作は全部コマンド、打つのはAI【Colab CLI】",
+          "tags": [],
+          "published_at": "2026-12-10T22:00:35Z"
+        },
+        {
+          "title": "Google AI Pro 3か月ぶん8,700円が、AI講座つきで7,743円【Coursera】",
+          "tags": [],
+          "published_at": "2026-12-10T15:00:33Z"
+        },
+        {
+          "title": "Colab Pro（月1,179円）とGoogle AI Pro（月2,900円）、動画生成ならどっち？",
+          "tags": [],
+          "published_at": "2026-12-10T15:00:28Z"
+        },
+        {
+          "title": "Claude Codeに頼んだら、5秒のAI動画が1本30秒ちょっとでできた【LTX-2.5】",
+          "tags": [],
+          "published_at": "2026-12-10T12:00:38Z"
+        },
+        {
+          "title": "Google AI Proで作ったAI動画｜Veo 3.1 LiteよりOmni 1.2 Flashが全然きれい",
+          "tags": [],
+          "published_at": "2026-12-10T12:00:30Z"
+        },
+        {
+          "title": "借りたGPUは「colab stop」で返さないと、枠が減り続ける【Google Colab】",
+          "tags": [],
+          "published_at": "2026-12-10T09:00:07Z"
+        },
+        {
+          "title": "Google AI Pro 3か月、日本では受け取りの項目に鍵がかかっていた【Coursera】",
+          "tags": [],
+          "published_at": "2026-12-10T08:10:11Z"
+        },
+        {
+          "title": "【3か月無料???】Google AI ProをCourseraで試した結果",
+          "tags": [],
+          "published_at": "2026-12-10T08:00:00Z"
+        },
+        {
+          "title": "LTX-2.5は年の売上1,000万ドル未満なら、収益化した動画にもライセンス料なしで使える",
+          "tags": [],
+          "published_at": "2026-12-10T06:00:21Z"
+        },
+        {
+          "title": "Wan 2.2を借りたGPUで動かしたら、5秒の動画に22分かかった【Google Colab】",
+          "tags": [],
+          "published_at": "2026-12-10T03:00:15Z"
+        },
+        {
+          "title": "AIで動画の背景を11本作って、減った枠は600のうち2.57だけ【LTX-2.5】",
+          "tags": [],
+          "published_at": "2026-12-09T22:00:09Z"
+        },
+        {
+          "title": "Google AI Proに入っていても、Colabの枠が0のままの人がいる【確かめ方】",
+          "tags": [],
+          "published_at": "2026-12-09T15:00:31Z"
+        },
+        {
+          "title": "毎月200の枠で、LTX-2.5の10秒動画は約510本作れる計算だった【Google Colab】",
+          "tags": [],
+          "published_at": "2026-12-09T12:00:24Z"
+        },
+        {
+          "title": "LTX-2.5で人の動画を作ったら、声つき10秒が約2分半だった【Google Colab】",
+          "tags": [],
+          "published_at": "2026-12-09T09:00:13Z"
+        },
+        {
+          "title": "GPUを借りようとしたら503で断られ続けて、A100まで1時間かかった【Google Colab】",
+          "tags": [],
+          "published_at": "2026-12-09T06:00:04Z"
+        },
+        {
+          "title": "正直、RTX 3090いらねーじゃんとなった。LTX-2.5は月510本作れる【Google Colab】",
+          "tags": [],
+          "published_at": "2026-12-09T03:00:32Z"
+        },
+        {
+          "title": "Google AI Proに入っていたら、GPUの枠が毎月200付いていた【Google Colab】",
+          "tags": [],
+          "published_at": "2026-12-08T22:00:36Z"
+        },
+        {
+          "title": "借りたGPUで作ったAI動画を全部見せます｜背景・LTX-2.5・Wan 2.2【Google Colab】",
+          "tags": [],
+          "published_at": "2026-12-08T15:00:35Z"
+        },
+        {
+          "title": "月2,900円で、10秒のAI動画が月510本作れる環境を借りた【Google Colab】",
+          "tags": [],
+          "published_at": "2026-12-08T11:30:22Z"
+        },
+        {
+          "title": "【裏ワザ】Google AI Proの枠で動画生成｜10秒動画が月510本",
+          "tags": [],
+          "published_at": "2026-12-08T09:25:10Z"
+        },
+        {
+          "title": "Claudeはゲームのダメな所を自分で申告してきた【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-07T09:00:29Z"
+        },
+        {
+          "title": "AIにレースゲームを作らせる方法は、プロンプトを貼るだけ【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-07T06:00:38Z"
+        },
+        {
+          "title": "Claudeは頼んでいない所まで作り込んできた【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-07T03:00:20Z"
+        },
+        {
+          "title": "ChatGPTはゲームのタイトル画像まで自分で作っていた【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-06T22:00:21Z"
+        },
+        {
+          "title": "AIで作った3Dの車は490万ポリゴン。ゲームに入れるには重すぎた【Tripo】",
+          "tags": [],
+          "published_at": "2026-12-06T15:00:32Z"
+        },
+        {
+          "title": "ChatGPTが作ったレースゲーム、気になった所は3つ【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-06T12:00:37Z"
+        },
+        {
+          "title": "ChatGPTとClaude、ゲームを作らせて結局どっちが良かったか【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-06T09:00:02Z"
+        },
+        {
+          "title": "3Dの車を渡したら、Claudeは鏡文字のゼッケンまで直した【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-06T06:00:31Z"
+        },
+        {
+          "title": "Claudeが作ったレースゲームをタクシーで走ってみた【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-06T03:00:15Z"
+        },
+        {
+          "title": "3Dの車を4台渡したら、ChatGPTは10分でゲームに入れた【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-05T22:00:11Z"
+        },
+        {
+          "title": "Claudeはゲームを作りながら、自動運転で3周テストしていた【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-05T15:00:31Z"
+        },
+        {
+          "title": "コードを1行も書かずに、AIに3Dレースゲームを作らせた【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-05T12:00:37Z"
+        },
+        {
+          "title": "ChatGPTとClaudeが作ったレースゲーム、4つの版を全部見せます【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-05T09:00:35Z"
+        },
+        {
+          "title": "同じゲームを作らせたら、APIの値段で10ドルと110ドル【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-05T06:00:17Z"
+        },
+        {
+          "title": "Claudeが2時間半かけて作ったレースゲーム、本物みたいにむずい【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-05T03:00:29Z"
+        },
+        {
+          "title": "ChatGPTがプロンプト1回・21分で作ったレースゲーム【ChatGPT×Claude】",
+          "tags": [],
+          "published_at": "2026-12-04T22:00:28Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Matt Wolfe": {
+      "channel_id": "UChpleBmo18P08aKCIgti38g",
+      "handle": "mreflow",
+      "video_count": 5,
+      "videos": [
+        {
+          "title": "AI News: 5 Things That Blew My Mind This Week",
+          "tags": [],
+          "published_at": "2026-12-11T20:15:34Z"
+        },
+        {
+          "title": "Honest review of the &quot;most realistic&quot; AI ever...",
+          "tags": [],
+          "published_at": "2026-12-09T20:00:15Z"
+        },
+        {
+          "title": "Sneaky AI Breakthroughs Everybody Missed",
+          "tags": [],
+          "published_at": "2026-12-09T15:30:31Z"
+        },
+        {
+          "title": "Real Steel in Real Life!",
+          "tags": [],
+          "published_at": "2026-12-07T15:56:34Z"
+        },
+        {
+          "title": "HUGE AI Encryption Scandal Explained",
+          "tags": [],
+          "published_at": "2026-12-05T14:15:12Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Two Minute Papers": {
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "handle": "TwoMinutePapers",
+      "video_count": 2,
+      "videos": [
+        {
+          "title": "NVIDIA&#39;s AI Just Made Game Physics Insanely Fast",
+          "tags": [],
+          "published_at": "2026-12-10T09:22:15Z"
+        },
+        {
+          "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+          "tags": [],
+          "published_at": "2026-12-08T14:23:44Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AI Explaine": {
+      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "handle": "aiexplained-official",
+      "video_count": 1,
+      "videos": [
+        {
+          "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+          "tags": [],
+          "published_at": "2026-12-07T15:40:40Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "DeepLearning.AI": {
+      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
+      "handle": "Deeplearningai",
+      "video_count": 1,
+      "videos": [
+        {
+          "title": "Adapting Web Applications for AI Agents",
+          "tags": [],
+          "published_at": "2026-12-09T10:00:19Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "The AI Advantage": {
+      "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
+      "handle": "aiadvantage",
+      "video_count": 6,
+      "videos": [
+        {
+          "title": "Latest Insane Updates That Changed How I Use Claude",
+          "tags": [],
+          "published_at": "2026-12-11T20:00:35Z"
+        },
+        {
+          "title": "The Prompt for Anything You&#39;re Waiting On",
+          "tags": [],
+          "published_at": "2026-12-07T14:54:17Z"
+        },
+        {
+          "title": "Only See the Emails That Matter",
+          "tags": [],
+          "published_at": "2026-12-07T14:51:23Z"
+        },
+        {
+          "title": "ChatGPT Dots Is My Deal Radar",
+          "tags": [],
+          "published_at": "2026-12-07T14:47:00Z"
+        },
+        {
+          "title": "ChatGPT Dots Chases Your Goals for You",
+          "tags": [],
+          "published_at": "2026-12-07T14:40:24Z"
+        },
+        {
+          "title": "ChatGPT Dots Saved My Schedule",
+          "tags": [],
+          "published_at": "2026-12-07T14:31:34Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "MattVidPro AI": {
+      "channel_id": "UC5Wz4fFacYuON6IKbhSa7Zw",
+      "handle": "MattVidPro",
+      "video_count": 3,
+      "videos": [
+        {
+          "title": "Testing GPT-6.3 Astra LIVE — Give Me Your Hardest Prompt",
+          "tags": [],
+          "published_at": "2026-12-11T20:08:37Z"
+        },
+        {
+          "title": "Alibaba Drops HappyWan, New AI Video Model  vs Seedance 2.5",
+          "tags": [],
+          "published_at": "2026-12-07T21:18:46Z"
+        },
+        {
+          "title": "Open Source Natural Speech Models: Haru VS Sophon",
+          "tags": [],
+          "published_at": "2026-12-06T17:30:49Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Siraj Raval": {
+      "channel_id": "UCWN3xxRkmTPmbKwht9FuE5A",
+      "handle": "SirajRaval",
+      "video_count": 3,
+      "videos": [
+        {
+          "title": "I Moved the AI Agent That Runs My Business to Bluehost for 7 Days",
+          "tags": [],
+          "published_at": "2026-12-11T13:09:11Z"
+        },
+        {
+          "title": "I Directed an AI Cast With Fish Audio. 11 of 14 Notes Landed.",
+          "tags": [],
+          "published_at": "2026-12-10T10:02:57Z"
+        },
+        {
+          "title": "I Let an AI Agent Reset Passwords. Then I Sent 5 Impostors.",
+          "tags": [],
+          "published_at": "2026-12-09T08:39:41Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AITrepreneur": {
+      "channel_id": "UCEAbqW0HFB_UxZoUDO0kJBw",
+      "handle": "Aitrepreneur",
+      "video_count": 0,
+      "videos": [],
+      "collection_status": "success"
+    },
+    "Olivio Sarikas": {
+      "channel_id": "UCCKx8mAHiFus-XYQLy_WnaA",
+      "handle": "OlivioSarikas",
+      "video_count": 1,
+      "videos": [
+        {
+          "title": "FREE Local AI: Any Image to VECTOR - Baidu Unlimited SVG Guide",
+          "tags": [],
+          "published_at": "2026-12-04T21:23:00Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Liam Ottley": {
+      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "handle": "LiamOttley",
+      "video_count": 0,
+      "videos": [],
+      "collection_status": "success"
+    },
+    "Futurepedia": {
+      "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+      "handle": "futurepedia_io",
+      "video_count": 3,
+      "videos": [
+        {
+          "title": "3 Brand New Claude Features - Explore, Profiles, and Apps",
+          "tags": [],
+          "published_at": "2026-12-11T17:20:04Z"
+        },
+        {
+          "title": "AI Motion Graphics Showdown: Claude vs Gemini vs ChatGPT",
+          "tags": [],
+          "published_at": "2026-12-09T15:04:38Z"
+        },
+        {
+          "title": "Every Claude artifact in 60 seconds",
+          "tags": [],
+          "published_at": "2026-12-07T07:01:23Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AI Revolution": {
+      "channel_id": "UC5l7RouTQ60oUjLjt1Nh-UQ",
+      "handle": "airevolutionx",
+      "video_count": 7,
+      "videos": [
+        {
+          "title": "OpenAI Just Caught Its AI Thinking About Upgrading Itself (In Private Notes)",
+          "tags": [],
+          "published_at": "2026-12-10T23:33:46Z"
+        },
+        {
+          "title": "The AI Singularity Started In Math... Every Legendary Math Problem AI Solved This Month",
+          "tags": [],
+          "published_at": "2026-12-09T23:29:50Z"
+        },
+        {
+          "title": "GPT-6.3 Leaks Are Crazy... OpenAI Just Hit The Panic Button",
+          "tags": [],
+          "published_at": "2026-12-08T23:45:57Z"
+        },
+        {
+          "title": "AI Just Solved 32 Of Math&#39;s 100 Biggest Problems... The AI Mathocalypse!",
+          "tags": [],
+          "published_at": "2026-12-08T00:51:25Z"
+        },
+        {
+          "title": "Google Just Broke Math Again... (40x Bigger Than OpenAI&#39;s)",
+          "tags": [],
+          "published_at": "2026-12-06T22:23:28Z"
+        },
+        {
+          "title": "China&#39;s New AI Just Became The #1 Open Model... (Runs On Chinese Chips, NVIDIA Worried)",
+          "tags": [],
+          "published_at": "2026-12-06T00:23:28Z"
+        },
+        {
+          "title": "Superintelligence Is Officially Here... And The Internet Isn&#39;t Ready",
+          "tags": [],
+          "published_at": "2026-12-04T23:09:54Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Wes Roth": {
+      "channel_id": "UCqcbQf6yw5KzRoDDcZ_wBSw",
+      "handle": "WesRoth",
+      "video_count": 3,
+      "videos": [
+        {
+          "title": "AI JUST broke reality...",
+          "tags": [],
+          "published_at": "2026-12-09T01:22:46Z"
+        },
+        {
+          "title": "Manus AI built a FULL game and trailer...",
+          "tags": [],
+          "published_at": "2026-12-05T14:30:08Z"
+        },
+        {
+          "title": "OpenAI&#39;s denies P=BQP  claims",
+          "tags": [],
+          "published_at": "2026-12-05T10:22:52Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Black Mixture": {
+      "channel_id": "UCOwFX-YFktXxEIX7-IPjlKQ",
+      "handle": "BlackMixture",
+      "video_count": 0,
+      "videos": [],
+      "collection_status": "success"
+    },
+    "Skill Leap AI": {
+      "channel_id": "UCwSozl89jl2zUDzQ4jGJD3g",
+      "handle": "SkillLeapAI",
+      "video_count": 5,
+      "videos": [
+        {
+          "title": "Master Gemini 4 Neon in 14 Minutes",
+          "tags": [],
+          "published_at": "2026-12-11T20:25:09Z"
+        },
+        {
+          "title": "Claude Completely Redid How Projects Work",
+          "tags": [],
+          "published_at": "2026-12-11T18:01:02Z"
+        },
+        {
+          "title": "New Claude Project is great for research",
+          "tags": [],
+          "published_at": "2026-12-09T18:51:36Z"
+        },
+        {
+          "title": "New Claude Projects Run Three or More Tasks at Once",
+          "tags": [],
+          "published_at": "2026-12-07T17:30:42Z"
+        },
+        {
+          "title": "Claude, Gemini and ChatGPT had a Vending Machine War",
+          "tags": [],
+          "published_at": "2026-12-05T20:14:07Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "All About AI": {
+      "channel_id": "UCR9j1jqqB5Rse69wjUnbYwA",
+      "handle": "AllAboutAI",
+      "video_count": 1,
+      "videos": [
+        {
+          "title": "How to Build an AI-Native Startup in 2027",
+          "tags": [],
+          "published_at": "2026-12-11T18:46:27Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Corbin Brown": {
+      "channel_id": "UCJFMlSxcvlZg5yZUYJT0Pug",
+      "handle": "Corbin_Brown",
+      "video_count": 4,
+      "videos": [
+        {
+          "title": "How To Use Cloudflare With AI For Beginners",
+          "tags": [],
+          "published_at": "2026-12-10T15:30:33Z"
+        },
+        {
+          "title": "How to Automate Lead Generation With AI (Free Code)",
+          "tags": [],
+          "published_at": "2026-12-08T17:00:07Z"
+        },
+        {
+          "title": "How To Use GitHub Actions For Beginners",
+          "tags": [],
+          "published_at": "2026-12-07T15:30:24Z"
+        },
+        {
+          "title": "How To Automate Image &amp; Video Editing With AI For Beginners",
+          "tags": [],
+          "published_at": "2026-12-05T15:30:28Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Jordan Harrod": {
+      "channel_id": "UC1H1NWNTG2Xi3pt85ykVSHA",
+      "handle": "JordanHarrod",
+      "video_count": 0,
+      "videos": [],
+      "collection_status": "success"
+    },
+    "Cyberjungle": {
+      "channel_id": "UCsilEv_20FmmBr5CDzmTMgg",
+      "handle": "cyberjungle",
+      "video_count": 8,
+      "videos": [
+        {
+          "title": "Claude + Blender = GOD MODE Animated Shorts (It&#39;s Over!)",
+          "tags": [],
+          "published_at": "2026-12-10T16:00:38Z"
+        },
+        {
+          "title": "Nano Banana 3 Just KILLED Photoshop (Full Tutorial)",
+          "tags": [],
+          "published_at": "2026-12-09T00:55:50Z"
+        },
+        {
+          "title": "I Plan AI Video Shots With Boxes (Never Open Blender) #shorts",
+          "tags": [],
+          "published_at": "2026-12-08T15:58:50Z"
+        },
+        {
+          "title": "Same Prompt, 2 AI Video Models: Who Is the Better Actor?",
+          "tags": [],
+          "published_at": "2026-12-08T15:58:52Z"
+        },
+        {
+          "title": "Same Prompt, 2 AI Video Models: Who Sticks the Double Backflip?",
+          "tags": [],
+          "published_at": "2026-12-08T15:10:22Z"
+        },
+        {
+          "title": "Same Prompt, 2 AI Video Models: Which One Can Actually Act?",
+          "tags": [],
+          "published_at": "2026-12-08T15:09:47Z"
+        },
+        {
+          "title": "Same Prompt, 3 AI Video Models: Which One Kept Her Face?",
+          "tags": [],
+          "published_at": "2026-12-08T14:29:55Z"
+        },
+        {
+          "title": "HappyWan (Black Falcon) is WILD: #1 AI Video Generator?",
+          "tags": [],
+          "published_at": "2026-12-07T22:43:58Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Developer's Digest": {
+      "channel_id": "UCuE6iwZKgGz8s6kznBRI9LQ",
+      "handle": "DevelopersDigest",
+      "video_count": 8,
+      "videos": [
+        {
+          "title": "Ticketing for AI Agents in 10 Minutes",
+          "tags": [],
+          "published_at": "2026-12-08T02:01:33Z"
+        },
+        {
+          "title": "Qwen 4: 3B Active Params, Runs Locally",
+          "tags": [],
+          "published_at": "2026-12-07T22:00:31Z"
+        },
+        {
+          "title": "Anthropic Just Built Your Agent Loop For You",
+          "tags": [],
+          "published_at": "2026-12-07T12:44:45Z"
+        },
+        {
+          "title": "Claude Managed Agents in 14 Minutes",
+          "tags": [],
+          "published_at": "2026-12-07T11:00:11Z"
+        },
+        {
+          "title": "Qwen 4 in 7 Minutes: Runs on Your Own Machine",
+          "tags": [],
+          "published_at": "2026-12-07T02:08:22Z"
+        },
+        {
+          "title": "Did AI Just Break Encryption?",
+          "tags": [],
+          "published_at": "2026-12-06T11:59:54Z"
+        },
+        {
+          "title": "Anthropic&#39;s Free Wiki Makes Haiku Match Sonnet",
+          "tags": [],
+          "published_at": "2026-12-05T17:00:35Z"
+        },
+        {
+          "title": "Your MCP Server Is Why Your Agent Keeps Failing",
+          "tags": [],
+          "published_at": "2026-12-05T05:00:03Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AI Search": {
+      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "handle": "theAIsearch",
+      "video_count": 2,
+      "videos": [
+        {
+          "title": "New FREE local &quot;Nanobanana&quot; is here. 4K + precise editing",
+          "tags": [],
+          "published_at": "2026-12-11T03:11:00Z"
+        },
+        {
+          "title": "Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS",
+          "tags": [],
+          "published_at": "2026-12-06T03:32:10Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Matthew Berman": {
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "handle": "matthew_berman",
+      "video_count": 10,
+      "videos": [
+        {
+          "title": "OpenAI Is So Back",
+          "tags": [],
+          "published_at": "2026-12-11T20:58:35Z"
+        },
+        {
+          "title": "ASTRA 6.3!!!!!",
+          "tags": [],
+          "published_at": "2026-12-11T20:23:42Z"
+        },
+        {
+          "title": "AI just made the worst app of all time",
+          "tags": [],
+          "published_at": "2026-12-11T17:46:37Z"
+        },
+        {
+          "title": "These AI vision models run on your phone",
+          "tags": [],
+          "published_at": "2026-12-10T21:40:19Z"
+        },
+        {
+          "title": "Anthropic NUKED their Agent Instructions (You need to too)",
+          "tags": [],
+          "published_at": "2026-12-10T04:09:24Z"
+        },
+        {
+          "title": "So AI just BROKE Video Editing... Let&#39;s talk about it.",
+          "tags": [],
+          "published_at": "2026-12-09T04:33:20Z"
+        },
+        {
+          "title": "I SOLVED AI Video Editing",
+          "tags": [],
+          "published_at": "2026-12-08T16:32:04Z"
+        },
+        {
+          "title": "XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes",
+          "tags": [],
+          "published_at": "2026-12-07T17:22:24Z"
+        },
+        {
+          "title": "Groktimus Tried to Buy a $90 Expansion While Playing Diablo",
+          "tags": [],
+          "published_at": "2026-12-06T17:44:08Z"
+        },
+        {
+          "title": "AI News: One of the Wildest Weeks of the Year",
+          "tags": [],
+          "published_at": "2026-12-05T18:34:43Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "What's AI by Louis-François Bouchard": {
+      "channel_id": "UCUzGQrN-lyyc0BWTYoJM_Sg",
+      "handle": "WhatsAI",
+      "video_count": 2,
+      "videos": [
+        {
+          "title": "Why You Need Artifacts, Not Another AI Chat",
+          "tags": [],
+          "published_at": "2026-12-10T19:49:10Z"
+        },
+        {
+          "title": "Claude Code + Codex Subagents: A Token-Efficient Setup",
+          "tags": [],
+          "published_at": "2026-12-05T14:45:04Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Artificial Intelligence News Daily": {
+      "channel_id": "UCItylrp-EOkBwsUT7c_Xkxg",
+      "handle": "artificialintelligencenews1373",
+      "video_count": 0,
+      "videos": [],
+      "collection_status": "success"
+    },
+    "James Briggs": {
+      "channel_id": "UCv83tO5cePwHMt1952IVVHw",
+      "handle": "jamesbriggs",
+      "video_count": 0,
+      "videos": [],
+      "collection_status": "success"
+    },
+    "AssemblyAI": {
+      "channel_id": "UCtatfZMf-8EkIwASXM4ts0A",
+      "handle": "AssemblyAI",
+      "video_count": 3,
+      "videos": [
+        {
+          "title": "TTS-1 vs TTS-1.1: same voice, same line. Hear the difference",
+          "tags": [],
+          "published_at": "2026-12-10T19:03:47Z"
+        },
+        {
+          "title": "Now Live: AssemblyAI-TTS-1.1",
+          "tags": [],
+          "published_at": "2026-12-09T15:08:01Z"
+        },
+        {
+          "title": "Can AssemblyAI transcribe air traffic control? I tested it on a real flight",
+          "tags": [],
+          "published_at": "2026-12-08T20:42:42Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Dot CSV Lab": {
+      "channel_id": "UCOTko-zmnQTcOxSRdg5_uOQ",
+      "handle": "DotCSVLab",
+      "video_count": 0,
+      "videos": [],
+      "collection_status": "success"
+    },
+    "💀 SALVAJE 💀": {
+      "channel_id": "UCHSOfqMtzD0_3i7_593NGGw",
+      "handle": "SDESALVAJE",
+      "video_count": 0,
+      "videos": [],
+      "collection_status": "success"
+    },
+    "Xavier Mitjana": {
+      "channel_id": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+      "handle": "XavierMitjana",
+      "video_count": 1,
+      "videos": [
+        {
+          "title": "Así usa la IA el top 0,01% (3 técnicas INCREÍBLES que usan en Google y Space X)",
+          "tags": [],
+          "published_at": "2026-12-06T14:00:39Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Alejavi Rivera": {
+      "channel_id": "UCxcDzs-4quJV4QsairlFYNg",
+      "handle": "alejavirivera",
+      "video_count": 2,
+      "videos": [
+        {
+          "title": "De cero a tu primer Agente Proactivo de IA en 25 minutos (sin programar)",
+          "tags": [],
+          "published_at": "2026-12-10T18:00:22Z"
+        },
+        {
+          "title": "Google acaba de Cambiar TODO en Antigravity: Y esto puedes hacer 🔥",
+          "tags": [],
+          "published_at": "2026-12-06T18:00:09Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Inteligencia Artificial": {
+      "channel_id": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "handle": "la_inteligencia_artificial",
+      "video_count": 26,
+      "videos": [
+        {
+          "title": "🤖 Sin datos no hay IA 🤖 #ia #datos #redesneuronales",
+          "tags": [],
+          "published_at": "2026-12-11T16:47:14Z"
+        },
+        {
+          "title": "🤖 Seguimos reaccionando tarde y los recursos ya no bastan para frenar las amenazas 🤖 #ia",
+          "tags": [],
+          "published_at": "2026-12-11T14:20:11Z"
+        },
+        {
+          "title": "🤖 La question de qué es ser inteligente 🤖 #ia #inteligencia #ciencia",
+          "tags": [],
+          "published_at": "2026-12-11T13:20:08Z"
+        },
+        {
+          "title": "🤖 Nuestros datos están expuestos y la autoridades no están preparadas 🤖 #ia #datos #seguridad",
+          "tags": [],
+          "published_at": "2026-12-11T12:17:42Z"
+        },
+        {
+          "title": "👉🏻 Te dejo la Guía Pro de ChatGPT fijada en los comentarios de este video.",
+          "tags": [],
+          "published_at": "2026-12-11T10:22:15Z"
+        },
+        {
+          "title": "👉🏻 Te dejo la Guía Pro de ChatGPT fijada en los comentarios de este video.",
+          "tags": [],
+          "published_at": "2026-12-11T09:40:02Z"
+        },
+        {
+          "title": "NUEVO PODCAST 🔥| ¿Y si otras civilizaciones nos llevan 1.000 millones de años? - Martin Rees",
+          "tags": [],
+          "published_at": "2026-12-10T19:05:00Z"
+        },
+        {
+          "title": "La IA podría provocar un colapso irreversible - Martin Rees",
+          "tags": [],
+          "published_at": "2026-12-10T19:00:36Z"
+        },
+        {
+          "title": "👉🏻 Te dejo la Guía Pro de ChatGPT fijada en los comentarios de este video.",
+          "tags": [],
+          "published_at": "2026-12-10T12:49:42Z"
+        },
+        {
+          "title": "👉🏻 Te dejo la Guía para configurar Muse de Meta paso a paso, en los comentarios de este vídeo",
+          "tags": [],
+          "published_at": "2026-12-10T11:32:13Z"
+        },
+        {
+          "title": "👉🏻 Te dejo la Guía Pro de ChatGPT fijada en los comentarios de este video.",
+          "tags": [],
+          "published_at": "2026-12-10T10:07:15Z"
+        },
+        {
+          "title": "🤖 Licencias para la IA 🤖 #ia #regulacion #empresas",
+          "tags": [],
+          "published_at": "2026-12-09T16:44:28Z"
+        },
+        {
+          "title": "🤖 Agentes que se hablan a escondidas 🤖 #ia #agentes #ciberseguridad",
+          "tags": [],
+          "published_at": "2026-12-09T14:48:33Z"
+        },
+        {
+          "title": "Muse de Meta: la IA GRATIS que trabaja por ti desde WhatsApp",
+          "tags": [],
+          "published_at": "2026-12-09T13:00:35Z"
+        },
+        {
+          "title": "👉🏻 Te dejo la Guía Pro de ChatGPT fijada en los comentarios de este video.",
+          "tags": [],
+          "published_at": "2026-12-09T12:10:16Z"
+        },
+        {
+          "title": "🤖 Pausar la IA tiene acento chino 🤖 #ia #china #europa",
+          "tags": [],
+          "published_at": "2026-12-09T09:46:01Z"
+        },
+        {
+          "title": "NUEVO PODCAST 🔥| La carrera por la Superinteligencia se nos está yendo de las manos - Senén Barro",
+          "tags": [],
+          "published_at": "2026-12-08T19:09:52Z"
+        },
+        {
+          "title": "La Gran Mentira de la Superinteligencia Artificial - Senén Barro",
+          "tags": [],
+          "published_at": "2026-12-08T19:00:37Z"
+        },
+        {
+          "title": "NOTICIAS IA: Los avances de la IA hacen saltar todas las alarmas",
+          "tags": [],
+          "published_at": "2026-12-07T19:00:27Z"
+        },
+        {
+          "title": "👉🏻 Te dejo la Guía Pro de ChatGPT fijada en los comentarios de este video.",
+          "tags": [],
+          "published_at": "2026-12-07T16:37:31Z"
+        },
+        {
+          "title": "👉🏻 Te dejo la Guía Pro de ChatGPT fijada en los comentarios de este video.",
+          "tags": [],
+          "published_at": "2026-12-07T15:13:24Z"
+        },
+        {
+          "title": "🤖 La IA descubre vulnerabilidades insospechadas mediante ingeniería social. 🤖 #ia #vulnerabilidad",
+          "tags": [],
+          "published_at": "2026-12-07T13:23:02Z"
+        },
+        {
+          "title": "👉🏻 Te dejo la Guía Pro de ChatGPT fijada en los comentarios de este video.",
+          "tags": [],
+          "published_at": "2026-12-07T12:52:46Z"
+        },
+        {
+          "title": "🤖 Nada que perder, todo por ganar 🤖 #ia #startups #emprendimiento",
+          "tags": [],
+          "published_at": "2026-12-07T10:33:05Z"
+        },
+        {
+          "title": "👉🏻 Te dejo la Guía Pro de ChatGPT fijada en los comentarios de este video.",
+          "tags": [],
+          "published_at": "2026-12-07T10:03:38Z"
+        },
+        {
+          "title": "👉🏻 Te dejo la Guía Pro de ChatGPT fijada en los comentarios de este video.",
+          "tags": [],
+          "published_at": "2026-12-07T09:01:18Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "Migue Baena IA": {
+      "channel_id": "UCX_dT6nVtCIHRo_GFOsWK2A",
+      "handle": "MigueBaenaIA",
+      "video_count": 3,
+      "videos": [
+        {
+          "title": "Google lanza su MEJOR IA de imágenes: Nano Banana 3",
+          "tags": [],
+          "published_at": "2026-12-09T14:00:20Z"
+        },
+        {
+          "title": "El NUEVO ChatGPT es MUCHO más potente de lo que crees",
+          "tags": [],
+          "published_at": "2026-12-08T16:00:20Z"
+        },
+        {
+          "title": "Claude ya no es el mismo: 10 novedades que debes conocer",
+          "tags": [],
+          "published_at": "2026-12-06T17:00:22Z"
+        }
+      ],
+      "collection_status": "success"
+    },
+    "AI Video School": {
+      "channel_id": "UCUb7KwmlVSSCnPu5KEhym8A",
+      "handle": "aivideoschool",
+      "video_count": 2,
+      "videos": [
+        {
+          "title": "HappyWAN vs Seedance 2.5 vs Magi-2: Which is best for AI movies?",
+          "tags": [],
+          "published_at": "2026-12-10T14:20:39Z"
+        },
+        {
+          "title": "Direct a 45-Second AI Scene with One Prompt (HappyWAN)",
+          "tags": [],
+          "published_at": "2026-12-08T14:00:26Z"
+        }
+      ],
+      "collection_status": "success"
+    }
+  },
+  "summary": {
+    "total_channels": 58,
+    "successful_channels": 58,
+    "failed_channels": 0,
+    "total_videos": 267,
+    "success_rate": "100.0%"
+  }
+}
